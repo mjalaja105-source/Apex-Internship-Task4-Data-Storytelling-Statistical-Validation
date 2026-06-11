@@ -1,0 +1,21 @@
+
+HYPOTHESIS TESTING REPORT
+
+Null Hypothesis (H0)
+--------------------
+Discount has no significant impact on Profit.
+
+Alternative Hypothesis (H1)
+---------------------------
+Discount significantly affects Profit.
+
+Results
+-------
+T Statistic : -16.1410
+
+P Value : 0.000000
+
+Conclusion
+----------
+Reject Null Hypothesis.
+Discount significantly affects Profit.

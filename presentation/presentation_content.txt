@@ -1,0 +1,62 @@
+
+SLIDE 1
+--------
+Task 4
+Data Storytelling & Statistical Validation
+
+SLIDE 2
+--------
+Project Objective
+
+Analyze business performance and validate
+findings using statistical testing.
+
+SLIDE 3
+--------
+Business Story
+
+Total Sales:
+2,297,200.86
+
+Total Profit:
+286,397.02
+
+SLIDE 4
+--------
+Key Findings
+
+Top Category:
+Technology
+
+Top Region:
+West
+
+SLIDE 5
+--------
+Hypothesis Testing
+
+Null Hypothesis:
+Discount has no impact on Profit.
+
+Alternative Hypothesis:
+Discount affects Profit.
+
+P-Value:
+0.000000
+
+SLIDE 6
+--------
+Conclusion
+
+Reject Null Hypothesis.
+Discount significantly affects Profit.
+
+SLIDE 7
+--------
+Recommendations
+
+Focus on profitable categories.
+
+Optimize discount strategy.
+
+Improve regional performance.

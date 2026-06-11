@@ -1,0 +1,21 @@
+
+FINAL BUSINESS INSIGHTS
+
+1. Total Sales:
+2,297,200.86
+
+2. Total Profit:
+286,397.02
+
+3. Top Category:
+Technology
+
+4. Top Region:
+West
+
+5. Statistical Validation:
+P-Value = 0.000000
+
+6. Recommendation:
+Improve discount management and focus on
+high-performing product categories.

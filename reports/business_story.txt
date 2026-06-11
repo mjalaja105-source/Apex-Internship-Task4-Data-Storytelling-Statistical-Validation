@@ -1,0 +1,32 @@
+
+DATA STORYTELLING REPORT
+
+Objective
+---------
+Analyze sales and profit performance to identify
+business growth opportunities.
+
+Key Findings
+------------
+1. Total Sales Generated : 2,297,200.86
+
+2. Total Profit Generated : 286,397.02
+
+3. Highest Revenue Category :
+   Technology
+
+4. Best Performing Region :
+   West
+
+Business Impact
+---------------
+The organization generates strong revenue from
+its top-performing categories and regions.
+Focusing marketing and inventory efforts on
+these segments can improve profitability.
+
+Recommendation
+--------------
+Increase investment in high-performing
+categories and optimize discount strategies
+to improve profit margins.
